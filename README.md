@@ -79,7 +79,7 @@ sequenceDiagram
 
 ## Engineering challenges
 
-**Never losing a message.** Each SMS is saved on the phone before it is sent. It leaves the outbox only after Telegram confirms it, and WorkManager retries when the internet returns.
+**Retrying until Telegram confirms.** Each SMS is saved on the phone before it is sent. It leaves the outbox only after Telegram confirms it, and WorkManager retries when the internet returns.
 
 **Staying alive on Android.** The system can stop background apps. A foreground service does the work, a watchdog checks it about every 15 minutes, and a boot receiver starts it after a restart.
 
