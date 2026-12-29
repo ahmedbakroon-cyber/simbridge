@@ -14,6 +14,22 @@
 
 People who travel or carry two phones often need a SIM card that is somewhere else, for a bank message or a missed call. SIM Bridge runs on the Android phone that holds the SIM and connects it to the owner's private Telegram bot. No extra server is needed.
 
+## App screens
+
+The app is in Arabic, with a right-to-left layout and light and dark themes.
+
+<table>
+<tr>
+<th>Home</th><th>Bot commands</th><th>Quiet hours</th><th>Privacy and backup</th>
+</tr>
+<tr>
+<td width="25%" valign="top"><img src="images/home.png" alt="Home screen showing that the service is running, the last message time and the outbox"></td>
+<td width="25%" valign="top"><img src="images/commands.png" alt="List of bot commands with short tips"></td>
+<td width="25%" valign="top"><img src="images/settings-calls.png" alt="Settings for theme, quiet hours and urgent repeat calls"></td>
+<td width="25%" valign="top"><img src="images/settings-privacy.png" alt="Settings for message history, verification codes and backup"></td>
+</tr>
+</table>
+
 ## Features
 
 | Messages | Calls | Control |
